@@ -8,9 +8,9 @@
       "size": 1000
     },
     {
-      "path": "mods/test-b-1.0.jar",
-      "sha1": "6d41e1d402596dff36396d1f0f288d17a4b9800a",
-      "size": 2000
+      "path": "mods/test-a-1.1.jar",
+      "sha1": "e851a34d489fe65b6f45ea10f23fb7e4853f145a",
+      "size": 1200
     }
   ],
   "optional": []
