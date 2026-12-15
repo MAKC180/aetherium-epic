@@ -1,0 +1,17 @@
+{
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.265",
+  "files": [
+    {
+      "path": "mods/test-a-1.0.jar",
+      "sha1": "3ae3644d6777a1f56a1defeabc74af9c4b313e49",
+      "size": 1000
+    },
+    {
+      "path": "mods/test-b-1.0.jar",
+      "sha1": "6d41e1d402596dff36396d1f0f288d17a4b9800a",
+      "size": 2000
+    }
+  ],
+  "optional": []
+}
