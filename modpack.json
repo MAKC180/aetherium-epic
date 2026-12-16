@@ -3,12 +3,6 @@
   "neoforge": "21.1.265",
   "files": [
     {
-      "path": "mods/Big Mod+neo-2.0.jar",
-      "sha1": "b21eecdf0def804bf9d7f40393ae70b4558ea058",
-      "size": 41943040,
-      "url": "https://github.com/MAKC180/aetherium-epic/releases/download/big-mods/b21eecdf0def804bf9d7f40393ae70b4558ea058.jar"
-    },
-    {
       "path": "mods/small+mod-1.0.jar",
       "sha1": "3ae3644d6777a1f56a1defeabc74af9c4b313e49",
       "size": 1000
