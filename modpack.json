@@ -476,8 +476,8 @@
     },
     {
       "path": "mods/rokkit-2.8.jar",
-      "sha1": "dad12bbc9461ef21fd99b61054d5574461111cce",
-      "size": 2016131
+      "sha1": "a02524cd076304091826cfae994a72187b4df408",
+      "size": 2016318
     },
     {
       "path": "mods/rustcat-1.0.jar",
@@ -516,8 +516,8 @@
     },
     {
       "path": "mods/swardworld-1.12.jar",
-      "sha1": "575dc03de0ec7b8beb740ac6a2797d7bf3d753d2",
-      "size": 8427467
+      "sha1": "f91dc5ff826591c3019478139279e5d43a4eef4b",
+      "size": 8465948
     },
     {
       "path": "mods/t_and_t-neoforge-fabric-1.13.9+1.21.1.jar",
