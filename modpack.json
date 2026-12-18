@@ -43,11 +43,6 @@
       "size": 10789250
     },
     {
-      "path": "mods/DynamicBrightness-neoforge-1.3.1.jar",
-      "sha1": "c0bddb2585a518a2d5a7183217c607ca3dffc56d",
-      "size": 120468
-    },
-    {
       "path": "mods/FarmersDelight-1.21.1-1.3.2.jar",
       "sha1": "bf7e7dede99e832de20e191b1f6c11f7a9b9a622",
       "size": 3163042
@@ -61,11 +56,6 @@
       "path": "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
       "sha1": "a31c3f36330f19aa538add3d727782a62c9c30ad",
       "size": 90717
-    },
-    {
-      "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
-      "sha1": "f991166f7c82b493481c876e3c83c9fac4159671",
-      "size": 368896
     },
     {
       "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
@@ -88,11 +78,6 @@
       "size": 167431
     },
     {
-      "path": "mods/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
-      "sha1": "71bd6de2b01441d92be1e109879b76b7750bd787",
-      "size": 7096988
-    },
-    {
       "path": "mods/Quark-4.1-482.jar",
       "sha1": "f73c3008321a9fb2da1151be9b49f0dfd006b6b5",
       "size": 15576704
@@ -106,11 +91,6 @@
       "path": "mods/Skarts-Decorations-0.3.5.2-(1.21.1).jar",
       "sha1": "e8747ee2a8a5b78259a4b38237fa14980f08f28b",
       "size": 8095475
-    },
-    {
-      "path": "mods/Stellar View-1.21.1-0.5.2-NeoForge.jar",
-      "sha1": "8c3c9b8d06c5917b70152c07a89701307bfd3065",
-      "size": 564564
     },
     {
       "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
@@ -148,6 +128,11 @@
       "size": 131893
     },
     {
+      "path": "mods/aetherium_guard-1.0.0.jar",
+      "sha1": "de05d9ef0b38d8ce35a93340c8ee16dfa6e81944",
+      "size": 10443
+    },
+    {
       "path": "mods/alltheleaks-1.1.16-1.21.1-neoforge.jar",
       "sha1": "216772b6278e0d99208517a9207721318903f1e5",
       "size": 573753
@@ -156,11 +141,6 @@
       "path": "mods/anvilcore-10.1 Release-neoforge-1.21.1.jar",
       "sha1": "d807fa23228c5260aa85413c4eab03a577cdd255",
       "size": 104557
-    },
-    {
-      "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
-      "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
-      "size": 75804
     },
     {
       "path": "mods/aquaculturedelight-1.2.0-neoforge-1.21.1.jar",
@@ -284,26 +264,6 @@
       "size": 583525
     },
     {
-      "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
-      "sha1": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e",
-      "size": 220193
-    },
-    {
-      "path": "mods/dynamiclights-1.21.1.2NF.jar",
-      "sha1": "22f928d753ea6a6c05706ff7782c614ad12a75d1",
-      "size": 49110
-    },
-    {
-      "path": "mods/dynamicsurroundings-neoforge-1.21.1-0.4.2.jar",
-      "sha1": "675e9d0ed4ea3ac1e97539ee5c1d1e8c5cdca14d",
-      "size": 14844663
-    },
-    {
-      "path": "mods/entityculling-neoforge-1.12.1-mc1.21.1.jar",
-      "sha1": "75671869d5991e7fbeed77f0549501d1368d6f44",
-      "size": 1523607
-    },
-    {
       "path": "mods/epic-fight-21.17.3.1-mc1.21.1-neoforge.jar",
       "sha1": "fb199b7bbea2fc402da28ab586e73f47e32f8fc0",
       "size": 8578288
@@ -317,11 +277,6 @@
       "path": "mods/epic_api-21.3.1.jar",
       "sha1": "cfb57d825beb565445d185be17f6202c5793ec40",
       "size": 238031
-    },
-    {
-      "path": "mods/epicdeathscreen-neoforge-1.21.1-1.0.0.jar",
-      "sha1": "e008f8a209280b8f7c5b21c5937ca3c4503a20ef",
-      "size": 1497526
     },
     {
       "path": "mods/escalated-1.3.1-mc.1.21.1.jar",
@@ -364,11 +319,6 @@
       "size": 630584
     },
     {
-      "path": "mods/holdmyitemsnf-1.21.1v2.1.jar",
-      "sha1": "c4a8d9c03c659c696d63580e9b71e7a7c64dae33",
-      "size": 107291
-    },
-    {
       "path": "mods/intermediate-2.0-neoforge-1.21.1.jar",
       "sha1": "f585a742552265dbe47a1d0ef2832187f914f3a9",
       "size": 55263556,
@@ -388,11 +338,6 @@
       "path": "mods/kotlinforforge-5.12.0-all.jar",
       "sha1": "a2032c921e93a0ccb0db5d742167e3139c2de01b",
       "size": 7279276
-    },
-    {
-      "path": "mods/lanserverproperties-1.13.2-neoforge.jar",
-      "sha1": "be35dc531943b64e66295198276a0fcb38be0784",
-      "size": 44799
     },
     {
       "path": "mods/mc1.21.1-0.1.2-neoforge.jar",
@@ -415,16 +360,6 @@
       "size": 614138
     },
     {
-      "path": "mods/moreculling-neoforge-1.21.1-1.0.11.jar",
-      "sha1": "ea5ea2c826af8d8d4682d6cd867acb8e8ea983e7",
-      "size": 337255
-    },
-    {
-      "path": "mods/notenoughanimations-neoforge-1.12.4-mc1.21.1.jar",
-      "sha1": "b509863deaa27890f8db600f612966a07490a6cd",
-      "size": 1939625
-    },
-    {
       "path": "mods/ntgl-1.21.1-3.2.0.jar",
       "sha1": "706a7b91a8f46c4773d01f7a0137b6aaf271e33b",
       "size": 3965533
@@ -433,11 +368,6 @@
       "path": "mods/overgeared-1.21.1-1.6.16.jar",
       "sha1": "130e2974d57bfeb550334679a226e60a87b85ad1",
       "size": 1454390
-    },
-    {
-      "path": "mods/particular-1.21.1-NeoForge-1.5.5.jar",
-      "sha1": "ae12a64a5763c701325b8ca5bf6729f645a427e7",
-      "size": 314940
     },
     {
       "path": "mods/pfsable-1.0.jar",
@@ -476,13 +406,13 @@
     },
     {
       "path": "mods/rokkit-2.8.jar",
-      "sha1": "a02524cd076304091826cfae994a72187b4df408",
-      "size": 2016318
+      "sha1": "7870f2280ccb4f61e2cfa9c9d803259b00edacbb",
+      "size": 2017396
     },
     {
       "path": "mods/rustcat-1.0.jar",
-      "sha1": "e7fb54b1bcdb5c6949f12c2dd904bc7dea90b748",
-      "size": 11844543
+      "sha1": "041a24683c6666ba7ff180987d8b933edc96fa86",
+      "size": 11856498
     },
     {
       "path": "mods/sable-neoforge-1.21.1-2.0.3.jar",
@@ -493,16 +423,6 @@
       "path": "mods/sids_epic_emotez_1.5.jar",
       "sha1": "1d5f54785d640a24e33b5a6a5bdbf36e09e7a29b",
       "size": 1944882
-    },
-    {
-      "path": "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
-      "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068",
-      "size": 483373
-    },
-    {
-      "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
-      "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
-      "size": 1292934
     },
     {
       "path": "mods/someassemblyrequired-5.2.8.jar",
@@ -516,8 +436,8 @@
     },
     {
       "path": "mods/swardworld-1.12.jar",
-      "sha1": "043b37d8d0fa6e567bb6cbefff26a64965c4c614",
-      "size": 8820306
+      "sha1": "ac14e0ffcdf8bf29689912c71020a6393ea21d5f",
+      "size": 8983780
     },
     {
       "path": "mods/t_and_t-neoforge-fabric-1.13.9+1.21.1.jar",
@@ -543,16 +463,6 @@
       "path": "mods/twoplayersonehorse-neoforge-1.21.1-1.0.2.jar",
       "sha1": "c4256096b78ef3e1d90e70d392efede6e0fa3ea1",
       "size": 22418
-    },
-    {
-      "path": "mods/visual_keybinder-1.21.1-0.1.13-neoforge.jar",
-      "sha1": "58204c60c8f8b983dcb184b6104193ebf488b79f",
-      "size": 353558
-    },
-    {
-      "path": "mods/visualhealth-neoforge-1.21.1-2.0.2.jar",
-      "sha1": "1f8dd385f68aee2bee252ef5c216ce1e5f7d38ea",
-      "size": 1453480
     },
     {
       "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
