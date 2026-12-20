@@ -8,6 +8,11 @@
       "size": 1681254
     },
     {
+      "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+      "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
+      "size": 75804
+    },
+    {
       "path": "mods/Aquaculture-1.21.1-2.7.21.jar",
       "sha1": "93c2043c6a5cfbfbfba93321d044bc61d8a6547b",
       "size": 605949
@@ -43,6 +48,36 @@
       "size": 10789250
     },
     {
+      "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "sha1": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e",
+      "size": 220193
+    },
+    {
+      "path": "mods/DynamicBrightness-neoforge-1.3.1.jar",
+      "sha1": "c0bddb2585a518a2d5a7183217c607ca3dffc56d",
+      "size": 120468
+    },
+    {
+      "path": "mods/dynamiclights-1.21.1.2NF.jar",
+      "sha1": "22f928d753ea6a6c05706ff7782c614ad12a75d1",
+      "size": 49110
+    },
+    {
+      "path": "mods/dynamicsurroundings-neoforge-1.21.1-0.4.2.jar",
+      "sha1": "675e9d0ed4ea3ac1e97539ee5c1d1e8c5cdca14d",
+      "size": 14844663
+    },
+    {
+      "path": "mods/entityculling-neoforge-1.12.1-mc1.21.1.jar",
+      "sha1": "75671869d5991e7fbeed77f0549501d1368d6f44",
+      "size": 1523607
+    },
+    {
+      "path": "mods/epicdeathscreen-neoforge-1.21.1-1.0.0.jar",
+      "sha1": "e008f8a209280b8f7c5b21c5937ca3c4503a20ef",
+      "size": 1497526
+    },
+    {
       "path": "mods/FarmersDelight-1.21.1-1.3.2.jar",
       "sha1": "bf7e7dede99e832de20e191b1f6c11f7a9b9a622",
       "size": 3163042
@@ -58,14 +93,39 @@
       "size": 90717
     },
     {
+      "path": "mods/holdmyitemsnf-1.21.1v2.1.jar",
+      "sha1": "c4a8d9c03c659c696d63580e9b71e7a7c64dae33",
+      "size": 107291
+    },
+    {
+      "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "sha1": "f991166f7c82b493481c876e3c83c9fac4159671",
+      "size": 368896
+    },
+    {
       "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
       "sha1": "88ee316e68900080b017f60c12162e2731924cf8",
       "size": 726853
     },
     {
+      "path": "mods/lanserverproperties-1.13.2-neoforge.jar",
+      "sha1": "be35dc531943b64e66295198276a0fcb38be0784",
+      "size": 44799
+    },
+    {
+      "path": "mods/moreculling-neoforge-1.21.1-1.0.11.jar",
+      "sha1": "ea5ea2c826af8d8d4682d6cd867acb8e8ea983e7",
+      "size": 337255
+    },
+    {
       "path": "mods/MossyLib-1.5.0+1.21.1+neoforge.jar",
       "sha1": "c3ed14d35a7d95fc3b215ad5a2a604de4ff7b45c",
       "size": 179463
+    },
+    {
+      "path": "mods/notenoughanimations-neoforge-1.12.4-mc1.21.1.jar",
+      "sha1": "b509863deaa27890f8db600f612966a07490a6cd",
+      "size": 1939625
     },
     {
       "path": "mods/Oh-The-Biomes-Weve-Gone-NeoForge-2.6.0.jar",
@@ -76,6 +136,11 @@
       "path": "mods/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar",
       "sha1": "1867792e4e3d9fc6bb7acabb31cbec7a3d49ecad",
       "size": 167431
+    },
+    {
+      "path": "mods/particular-1.21.1-NeoForge-1.5.5.jar",
+      "sha1": "ae12a64a5763c701325b8ca5bf6729f645a427e7",
+      "size": 314940
     },
     {
       "path": "mods/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
@@ -98,6 +163,21 @@
       "size": 8095475
     },
     {
+      "path": "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+      "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068",
+      "size": 483373
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+      "size": 1292934
+    },
+    {
+      "path": "mods/Stellar View-1.21.1-0.5.2-NeoForge.jar",
+      "sha1": "8c3c9b8d06c5917b70152c07a89701307bfd3065",
+      "size": 564564
+    },
+    {
       "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
       "sha1": "2016eed89eac0eb0510d2190c3b0b80bf4346191",
       "size": 120364
@@ -116,6 +196,16 @@
       "path": "mods/VeggiesDelight-1.21.1-1.9.3.jar",
       "sha1": "e13dd609c697b88b374829088d4bfbc884dce8fd",
       "size": 565293
+    },
+    {
+      "path": "mods/visualhealth-neoforge-1.21.1-2.0.2.jar",
+      "sha1": "1f8dd385f68aee2bee252ef5c216ce1e5f7d38ea",
+      "size": 1453480
+    },
+    {
+      "path": "mods/visual_keybinder-1.21.1-0.1.13-neoforge.jar",
+      "sha1": "58204c60c8f8b983dcb184b6104193ebf488b79f",
+      "size": 353558
     },
     {
       "path": "mods/Zeta-1.1-40.jar",
