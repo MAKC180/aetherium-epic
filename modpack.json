@@ -3,11 +3,6 @@
   "neoforge": "21.1.265",
   "files": [
     {
-      "path": "mods/AdvancedPeripherals-1.21.1-0.8.2a.jar",
-      "sha1": "c5ec43be7209c5f74b27bab0df51979f18c4d02f",
-      "size": 1681254
-    },
-    {
       "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
       "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
       "size": 75804
@@ -271,11 +266,6 @@
       "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
       "sha1": "efc4cda6da4dd879f24d057ed0a6413764c9ba40",
       "size": 328813
-    },
-    {
-      "path": "mods/cc-tweaked-1.21.1-forge-1.121.0.jar",
-      "sha1": "946c83390aadfe0d8077198fcf22804cee206637",
-      "size": 3209662
     },
     {
       "path": "mods/climbable_ropes-2.1.1.jar",
