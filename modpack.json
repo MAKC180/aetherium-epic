@@ -23,6 +23,12 @@
       "size": 180824
     },
     {
+      "path": "mods/cars-1.0.jar",
+      "sha1": "149f0945d6e7b1608c39cfaca5442a59c465865c",
+      "size": 80942008,
+      "url": "https://github.com/MAKC180/aetherium-epic/releases/download/big-mods/149f0945d6e7b1608c39cfaca5442a59c465865c.jar"
+    },
+    {
       "path": "mods/Chunky-NeoForge-1.4.23.jar",
       "sha1": "ab0c74743a653020fe2dfc4986b43e893947f3e9",
       "size": 340572
