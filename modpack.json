@@ -209,6 +209,11 @@
       "size": 353558
     },
     {
+      "path": "mods/ww2-1.0.jar",
+      "sha1": "26433a8bed992297465a015a1938b33b7bd98cc6",
+      "size": 20864682
+    },
+    {
       "path": "mods/Zeta-1.1-40.jar",
       "sha1": "72f6efe421cfc0547c774ae8241d727b7d996754",
       "size": 763725
@@ -527,8 +532,8 @@
     },
     {
       "path": "mods/swardworld-1.12.jar",
-      "sha1": "fdd514da546f882d6e1ae17796967a9b1a59c473",
-      "size": 9237128
+      "sha1": "54c835e0ab60ed6ef4704403fb0ef2b9ab0a732e",
+      "size": 9239785
     },
     {
       "path": "mods/t_and_t-neoforge-fabric-1.13.9+1.21.1.jar",
