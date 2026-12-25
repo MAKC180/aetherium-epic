@@ -24,9 +24,9 @@
     },
     {
       "path": "mods/cars-1.0.jar",
-      "sha1": "9e42f41a8c3edb86bc7ec07761ab7a0665274625",
-      "size": 53527114,
-      "url": "https://github.com/MAKC180/aetherium-epic/releases/download/big-mods/9e42f41a8c3edb86bc7ec07761ab7a0665274625.jar"
+      "sha1": "e47c1fd639c29fc1a57abfbf3eeee2e1bb14e790",
+      "size": 53527670,
+      "url": "https://github.com/MAKC180/aetherium-epic/releases/download/big-mods/e47c1fd639c29fc1a57abfbf3eeee2e1bb14e790.jar"
     },
     {
       "path": "mods/Chunky-NeoForge-1.4.23.jar",
@@ -533,8 +533,8 @@
     },
     {
       "path": "mods/swardworld-1.12.jar",
-      "sha1": "588fd1b070a0e64ba081e121036e958d05eabe23",
-      "size": 12795109
+      "sha1": "7b80b981f5118dd4f42815b560ba974c4dfad276",
+      "size": 12923291
     },
     {
       "path": "mods/t_and_t-neoforge-fabric-1.13.9+1.21.1.jar",
