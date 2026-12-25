@@ -210,9 +210,9 @@
     },
     {
       "path": "mods/ww2-1.0.jar",
-      "sha1": "6fd039d87d2c5be59f52370f7d39a7a4e33112a6",
-      "size": 33002229,
-      "url": "https://github.com/MAKC180/aetherium-epic/releases/download/big-mods/6fd039d87d2c5be59f52370f7d39a7a4e33112a6.jar"
+      "sha1": "aa7e3f5bcb4df0f0b93c2f570f88af54b037e435",
+      "size": 33011642,
+      "url": "https://github.com/MAKC180/aetherium-epic/releases/download/big-mods/aa7e3f5bcb4df0f0b93c2f570f88af54b037e435.jar"
     },
     {
       "path": "mods/Zeta-1.1-40.jar",
@@ -533,8 +533,8 @@
     },
     {
       "path": "mods/swardworld-1.12.jar",
-      "sha1": "d00248c3ca24f6e6b8fa61afcf8ca6bcd80084e2",
-      "size": 12791900
+      "sha1": "629bbfcaa2ead1c3aae158738b3a62b1229fd01d",
+      "size": 12792989
     },
     {
       "path": "mods/t_and_t-neoforge-fabric-1.13.9+1.21.1.jar",
