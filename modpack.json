@@ -24,9 +24,9 @@
     },
     {
       "path": "mods/cars-1.0.jar",
-      "sha1": "55e7413add4f89a18afe2beddde3eea7c2d41005",
-      "size": 53271603,
-      "url": "https://github.com/MAKC180/aetherium-epic/releases/download/big-mods/55e7413add4f89a18afe2beddde3eea7c2d41005.jar"
+      "sha1": "ceafd094f3eb2078f61e712f81a2db26bdb6dbbf",
+      "size": 53525886,
+      "url": "https://github.com/MAKC180/aetherium-epic/releases/download/big-mods/ceafd094f3eb2078f61e712f81a2db26bdb6dbbf.jar"
     },
     {
       "path": "mods/Chunky-NeoForge-1.4.23.jar",
@@ -210,8 +210,8 @@
     },
     {
       "path": "mods/ww2-1.0.jar",
-      "sha1": "135c4dd3e4cddf3ad1bae9b7165a691b40bffa9b",
-      "size": 21096515
+      "sha1": "512bcaf504d5a25c76ffa1d6eaa1473a348dd19b",
+      "size": 21189765
     },
     {
       "path": "mods/Zeta-1.1-40.jar",
@@ -502,8 +502,8 @@
     },
     {
       "path": "mods/rokkit-2.8.jar",
-      "sha1": "acde52447f14e8159f046ac774c21085afe6191a",
-      "size": 1985062
+      "sha1": "3588b986fb57b4d0464261fcadc3967c6c318e02",
+      "size": 1987330
     },
     {
       "path": "mods/rustcat-1.0.jar",
@@ -532,8 +532,8 @@
     },
     {
       "path": "mods/swardworld-1.12.jar",
-      "sha1": "de4c5c0f08ad1098ccfd9f4496be9462b690909a",
-      "size": 11366183
+      "sha1": "28f420812ec1495ae9aab37b5c181610b908a51e",
+      "size": 11372341
     },
     {
       "path": "mods/t_and_t-neoforge-fabric-1.13.9+1.21.1.jar",
