@@ -210,9 +210,9 @@
     },
     {
       "path": "mods/ww2-1.0.jar",
-      "sha1": "bb4240f5d7ce9104ea5507496d2bc7adc324a0e4",
-      "size": 39334582,
-      "url": "https://github.com/MAKC180/aetherium-epic/releases/download/big-mods/bb4240f5d7ce9104ea5507496d2bc7adc324a0e4.jar"
+      "sha1": "0f511bd0403937b44ff0beaea2440aa79397ea4f",
+      "size": 39337431,
+      "url": "https://github.com/MAKC180/aetherium-epic/releases/download/big-mods/0f511bd0403937b44ff0beaea2440aa79397ea4f.jar"
     },
     {
       "path": "mods/Zeta-1.1-40.jar",
@@ -245,19 +245,9 @@
       "size": 104557
     },
     {
-      "path": "mods/aquaculturedelight-1.2.0-neoforge-1.21.1.jar",
-      "sha1": "111393c07a98f29cab1de0d91965cc1bc6d9d73f",
-      "size": 213607
-    },
-    {
       "path": "mods/architectury-13.0.11-neoforge.jar",
       "sha1": "008656a0702801174b8ec245ed7aad1921d6e9f1",
       "size": 584734
-    },
-    {
-      "path": "mods/astikorcartsredux-1.2.4.jar",
-      "sha1": "aaede46046d3989a5f58ccf00466e186119f54bd",
-      "size": 576717
     },
     {
       "path": "mods/attributefix-neoforge-1.21.1-21.1.3.jar",
@@ -503,8 +493,8 @@
     },
     {
       "path": "mods/rokkit-2.8.jar",
-      "sha1": "a9d157f17ad6e2a0640fd24fbb7fc9331911af59",
-      "size": 1999076
+      "sha1": "fd29ab9a1d05c2e52b62fbe1b48a5f31adf46c5e",
+      "size": 1997090
     },
     {
       "path": "mods/rustcat-1.0.jar",
@@ -533,8 +523,8 @@
     },
     {
       "path": "mods/swardworld-1.12.jar",
-      "sha1": "7b80b981f5118dd4f42815b560ba974c4dfad276",
-      "size": 12923291
+      "sha1": "31638db9604b931884dd21b4a60f24de453946fd",
+      "size": 12934754
     },
     {
       "path": "mods/t_and_t-neoforge-fabric-1.13.9+1.21.1.jar",
@@ -560,11 +550,6 @@
       "path": "mods/twoplayersonehorse-neoforge-1.21.1-1.0.2.jar",
       "sha1": "c4256096b78ef3e1d90e70d392efede6e0fa3ea1",
       "size": 22418
-    },
-    {
-      "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
-      "sha1": "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0",
-      "size": 4918442
     },
     {
       "path": "mods/worldedit-mod-7.3.8.jar",
