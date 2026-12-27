@@ -498,8 +498,8 @@
     },
     {
       "path": "mods/rustcat-1.0.jar",
-      "sha1": "db028d51b70d9373e1c9a79eb1cab61a4fee06ef",
-      "size": 12495352
+      "sha1": "05deaac67e5dfa1861684e941cedd7fa4b0a4f7d",
+      "size": 12495700
     },
     {
       "path": "mods/sable-neoforge-1.21.1-2.0.3.jar",
@@ -523,8 +523,8 @@
     },
     {
       "path": "mods/swardworld-1.12.jar",
-      "sha1": "4b9336926c08dd4cc9d886ff4c9235f49749e799",
-      "size": 13261930
+      "sha1": "8cefab69e5d7b88ccebd0d35632ddecdc6d839cb",
+      "size": 13264937
     },
     {
       "path": "mods/t_and_t-neoforge-fabric-1.13.9+1.21.1.jar",
